@@ -18,6 +18,8 @@ W, H = 101, 103
 robots = [
     [int(n) for n in findall(r"(-?\d+)", item)]  # Extract integers from each line
     for item in data.splitlines()  # Split the data by lines
+
+
 ]
 
 # Check that robots have 4 values (sx, sy, vx, vy)
